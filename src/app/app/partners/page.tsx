@@ -163,16 +163,16 @@ export default async function AdminPartnersPage() {
                       {partner.name}
                     </h2>
                     {partner.verified ? (
-                      <span className="eyebrow rounded-sm bg-forest/12 px-3 py-1 text-forest">
+                      <span className="rounded-sm text-xs font-semibold bg-forest/12 px-3 py-1 text-forest">
                         Verified
                       </span>
                     ) : (
-                      <span className="eyebrow rounded-sm bg-gold/20 px-3 py-1 text-clay">
+                      <span className="rounded-sm text-xs font-semibold bg-gold/20 px-3 py-1 text-clay">
                         Unverified
                       </span>
                     )}
                     {partner.hasLogin && (
-                      <span className="eyebrow rounded-sm bg-plum/10 px-3 py-1 text-plum">
+                      <span className="rounded-sm text-xs font-semibold bg-plum/10 px-3 py-1 text-plum">
                         Has a login
                       </span>
                     )}
@@ -195,19 +195,19 @@ export default async function AdminPartnersPage() {
 
                 <dl className="flex gap-x-8">
                   <div>
-                    <dt className="eyebrow text-smoke">Received</dt>
+                    <dt className="text-sm text-smoke">Received</dt>
                     <dd className="font-display tabular mt-1 text-xl font-medium text-plum">
                       {usd(partner.receivedCents)}
                     </dd>
                   </div>
                   <div>
-                    <dt className="eyebrow text-smoke">Claimed</dt>
+                    <dt className="text-sm text-smoke">Claimed</dt>
                     <dd className="font-display tabular mt-1 text-xl font-medium">
                       {usd(partner.claimedCents)}
                     </dd>
                   </div>
                   <div>
-                    <dt className="eyebrow text-smoke">Items</dt>
+                    <dt className="text-sm text-smoke">Items</dt>
                     <dd className="font-display tabular mt-1 text-xl font-medium">
                       {partner.pledgeCount}
                     </dd>

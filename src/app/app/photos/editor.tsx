@@ -141,22 +141,22 @@ function SlotCard({
           />
         ) : (
           <div className="px-4 text-center">
-            <p className="font-display text-3xl font-medium text-black/15">
+            <p className="font-display text-3xl font-medium text-smoke">
               {slot.label}
             </p>
-            <p className="eyebrow mt-1 text-smoke/60">Drop photo</p>
+            <p className="mt-1 text-sm text-smoke">Drop or choose a photo</p>
           </div>
         )}
 
         {pending && (
           <div className="absolute inset-0 flex items-center justify-center bg-charcoal/60">
-            <p className="eyebrow text-white">Working…</p>
+            <p className="text-sm font-semibold text-white">Working…</p>
           </div>
         )}
       </label>
 
       <div className="mt-2 flex items-baseline justify-between gap-2">
-        <p className="eyebrow text-plum">
+        <p className="text-sm font-semibold text-plum">
           {slot.category
             ? categories.find((c) => c.id === slot.category)?.label
             : "Before / After"}
@@ -165,9 +165,9 @@ function SlotCard({
           <button
             type="button"
             onClick={remove}
-            className="eyebrow cursor-pointer text-smoke/70 underline underline-offset-2 hover:text-plum"
+            className="cursor-pointer text-sm text-smoke underline underline-offset-2 hover:text-plum"
           >
-            Remove
+            Remove photo
           </button>
         )}
       </div>
@@ -234,7 +234,7 @@ export function Editor({
             type="button"
             onClick={() => setFilter(tab.id)}
             aria-pressed={filter === tab.id}
-            className={`eyebrow cursor-pointer rounded-sm border px-5 py-2 transition-colors ${
+            className={`cursor-pointer rounded-sm text-sm font-semibold border px-5 py-2 transition-colors ${
               filter === tab.id
                 ? "border-plum bg-plum text-white"
                 : "border-plum/30 text-smoke hover:border-plum hover:text-plum"
@@ -243,7 +243,7 @@ export function Editor({
             {tab.label}
           </button>
         ))}
-        <p className="eyebrow ml-auto text-smoke">
+        <p className="ml-auto text-sm text-smoke">
           {filled} of {total} filled
         </p>
       </div>

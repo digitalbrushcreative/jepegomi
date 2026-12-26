@@ -95,7 +95,7 @@ export default async function AdminEnquiriesPage() {
                         {enquiry.parentName}
                       </h2>
                       <span
-                        className={`eyebrow rounded-sm px-3 py-1 ${status.className}`}
+                        className={`rounded-sm text-xs font-semibold px-3 py-1 ${status.className}`}
                       >
                         {status.label}
                       </span>
@@ -125,7 +125,7 @@ export default async function AdminEnquiriesPage() {
                   <dl className="mt-5 flex flex-wrap gap-x-10 gap-y-3">
                     {details(enquiry).map(([label, value]) => (
                       <div key={label}>
-                        <dt className="eyebrow text-smoke">{label}</dt>
+                        <dt className="text-sm text-smoke">{label}</dt>
                         <dd className="mt-1 font-medium">{value}</dd>
                       </div>
                     ))}

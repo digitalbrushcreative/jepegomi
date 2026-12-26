@@ -2,9 +2,7 @@
 
 import { useActionState, useTransition } from "react";
 import { inviteUserAction, removeUserAction } from "../actions";
-
-const inputClass =
-  "mt-2 w-full rounded border border-black/15 bg-white px-4 py-3 outline-none focus:border-plum focus:ring-2 focus:ring-plum/20";
+import { inputClass } from "@/app/app/ui";
 
 export function InviteForm() {
   const [state, formAction, pending] = useActionState(
@@ -16,18 +14,18 @@ export function InviteForm() {
     <form action={formAction} className="mt-6">
       <div className="grid gap-5 sm:grid-cols-2">
         <label className="block">
-          <span className="eyebrow text-smoke">Name</span>
+          <span className="block text-sm font-bold text-smoke">Name</span>
           <input name="name" required className={inputClass} />
         </label>
 
         <label className="block">
-          <span className="eyebrow text-smoke">Email</span>
+          <span className="block text-sm font-bold text-smoke">Email</span>
           <input name="email" type="email" required className={inputClass} />
         </label>
       </div>
 
       <label className="mt-5 block">
-        <span className="eyebrow text-smoke">Password</span>
+        <span className="block text-sm font-bold text-smoke">Password</span>
         <input
           name="password"
           type="text"

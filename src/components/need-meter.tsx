@@ -50,7 +50,7 @@ const tones: Record<
   },
   dark: {
     track: "bg-white/15",
-    label: "text-white/50",
+    label: "text-white/70",
     figure: "text-white",
     muted: "text-white/60",
     emphasis: "text-gold",
