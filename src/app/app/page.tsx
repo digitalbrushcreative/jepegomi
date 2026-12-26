@@ -33,7 +33,7 @@ function Shell({
 function Missing({ children }: { children: React.ReactNode }) {
   return (
     <div className="mt-8 rounded border border-dashed border-smoke/40 bg-sand p-6">
-      <p className="eyebrow text-plum">Needs configuration</p>
+      <p className="font-semibold text-plum">Needs configuration</p>
       <div className="mt-3 space-y-3 text-sm leading-relaxed text-smoke">
         {children}
       </div>

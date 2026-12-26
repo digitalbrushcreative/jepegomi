@@ -273,7 +273,7 @@ export default async function AdminNeedsPage() {
                     {need.title}
                   </h3>
                   <div className="flex flex-wrap items-center gap-2">
-                    <span className="eyebrow rounded-sm bg-sand px-3 py-1 text-smoke">
+                    <span className="rounded-sm text-xs font-semibold bg-sand px-3 py-1 text-smoke">
                       {areaOf(need.area).label}
                       {/*
                         Which step it is in, on the same chip as the project,
@@ -285,12 +285,12 @@ export default async function AdminNeedsPage() {
                         ` · ${parts.find((part) => part.id === need.partId)!.title}`}
                     </span>
                     {!need.published && (
-                      <span className="eyebrow rounded-sm bg-plum/10 px-3 py-1 text-plum">
+                      <span className="rounded-sm text-xs font-semibold bg-plum/10 px-3 py-1 text-plum">
                         Hidden
                       </span>
                     )}
                     {need.closed && (
-                      <span className="eyebrow rounded-sm bg-forest/12 px-3 py-1 text-forest">
+                      <span className="rounded-sm text-xs font-semibold bg-forest/12 px-3 py-1 text-forest">
                         Finished
                       </span>
                     )}
@@ -360,7 +360,7 @@ export default async function AdminNeedsPage() {
                           offered.
                         */}
                         <span
-                          className={`eyebrow rounded-sm px-3 py-1 ${
+                          className={`rounded-sm text-xs font-semibold px-3 py-1 ${
                             group.settled
                               ? "bg-forest/12 text-forest"
                               : group.ready
@@ -411,7 +411,7 @@ export default async function AdminNeedsPage() {
                 </span>
               </p>
               <span
-                className={`eyebrow rounded-sm px-3 py-1 ${
+                className={`rounded-sm text-xs font-semibold px-3 py-1 ${
                   project.closed
                     ? "bg-forest/12 text-forest"
                     : project.published

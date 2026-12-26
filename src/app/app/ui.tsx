@@ -90,7 +90,7 @@ export function Stat({
 
   const body = (
     <>
-      <p className="text-[11px] font-semibold tracking-[0.12em] text-smoke uppercase">
+      <p className="text-sm font-semibold text-smoke">
         {label}
       </p>
       <p

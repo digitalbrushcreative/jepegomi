@@ -137,7 +137,7 @@ export default async function AdminPaymentsPage() {
             <div className="overflow-x-auto">
               <table className="w-full min-w-[46rem] text-left text-sm">
                 <thead>
-                  <tr className="border-b border-black/8 text-[11px] tracking-[0.1em] text-smoke uppercase">
+                  <tr className="border-b border-black/8 text-xs text-smoke">
                     <th scope="col" className="px-5 py-2.5 font-semibold">
                       When
                     </th>
