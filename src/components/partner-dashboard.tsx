@@ -473,7 +473,7 @@ export async function PartnerDashboard({
 
                     <div className="mt-3 flex flex-wrap items-center gap-3">
                       <span
-                        className={`eyebrow rounded-sm px-3 py-1 ${statusStyles[pledge.status]}`}
+                        className={`rounded-sm px-3 py-1 text-xs font-semibold ${statusStyles[pledge.status]}`}
                       >
                         {PLEDGE_LABELS[pledge.status]}
                       </span>

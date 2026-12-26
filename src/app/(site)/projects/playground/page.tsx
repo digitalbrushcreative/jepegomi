@@ -78,19 +78,19 @@ export default async function PlaygroundPage() {
       >
         <dl className="mt-12 flex flex-wrap gap-x-14 gap-y-6">
           <div>
-            <dt className="eyebrow text-white/50">The whole job</dt>
+            <dt className="eyebrow text-white/70">The whole job</dt>
             <dd className="font-display tabular mt-1.5 text-4xl font-medium text-gold">
               <Money cents={cents(totalUsd)} />
             </dd>
           </div>
           <div>
-            <dt className="eyebrow text-white/50">Equipment</dt>
+            <dt className="eyebrow text-white/70">Equipment</dt>
             <dd className="font-display tabular mt-1.5 text-4xl font-medium text-white">
               <Money cents={cents(quote.equipmentUsd)} />
             </dd>
           </div>
           <div>
-            <dt className="eyebrow text-white/50">Safe surface</dt>
+            <dt className="eyebrow text-white/70">Safe surface</dt>
             <dd className="font-display tabular mt-1.5 text-4xl font-medium text-white">
               <Money cents={cents(quote.groundUsd)} />
             </dd>

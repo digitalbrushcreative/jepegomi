@@ -383,13 +383,13 @@ export default async function NeedsPage() {
             {readyCount > 0 && (
               <>
                 <div>
-                  <dt className="eyebrow text-white/50">Open right now</dt>
+                  <dt className="eyebrow text-white/70">Open right now</dt>
                   <dd className="font-display tabular mt-1.5 text-4xl font-medium text-gold">
                     <Money cents={stillNeeded} />
                   </dd>
                 </div>
                 <div>
-                  <dt className="eyebrow text-white/50">
+                  <dt className="eyebrow text-white/70">
                     {readyCount === 1 ? "Item" : "Items"} waiting
                   </dt>
                   <dd className="font-display tabular mt-1.5 text-4xl font-medium text-white">
@@ -406,7 +406,7 @@ export default async function NeedsPage() {
             */}
             {projects.length > 0 && (
               <div>
-                <dt className="eyebrow text-white/50">
+                <dt className="eyebrow text-white/70">
                   {projects.length === 1 ? "Project" : "Projects"}
                 </dt>
                 <dd className="font-display tabular mt-1.5 text-4xl font-medium text-white">
@@ -416,7 +416,7 @@ export default async function NeedsPage() {
             )}
             {covered.length > 0 && (
               <div>
-                <dt className="eyebrow text-white/50">Fully covered</dt>
+                <dt className="eyebrow text-white/70">Fully covered</dt>
                 <dd className="font-display tabular mt-1.5 text-4xl font-medium text-white">
                   {covered.length}
                 </dd>
@@ -538,7 +538,7 @@ export default async function NeedsPage() {
             </ButtonLink>
           </div>
 
-          <p className="mt-10 text-sm text-white/45">
+          <p className="mt-10 text-sm text-white/70">
             Questions about any of this?{" "}
             <a
               href={`mailto:${site.email}`}
