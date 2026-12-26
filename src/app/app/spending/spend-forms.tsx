@@ -8,6 +8,7 @@ import {
   recordSpendAction,
   updateSpendAction,
 } from "./actions";
+import { Field, inputClass } from "@/app/app/ui";
 
 /**
  * The forms behind "Where the money went".
@@ -20,38 +21,11 @@ import {
  * decide whether it appears on the website.
  */
 
-const inputClass =
-  "mt-2 w-full rounded border border-black/15 bg-white px-4 py-3 outline-none focus:border-plum focus:ring-2 focus:ring-plum/20";
-
 const primaryButton =
   "cursor-pointer rounded bg-forest px-7 py-3 font-medium text-white transition-colors hover:bg-forest-light disabled:opacity-60";
 
 const quietButton =
   "cursor-pointer rounded border border-black/15 px-4 py-2 text-sm font-medium text-smoke transition-colors hover:bg-sand hover:text-plum disabled:opacity-60";
-
-function Field({
-  label,
-  hint,
-  children,
-  className = "",
-}: {
-  label: string;
-  hint?: string;
-  children: React.ReactNode;
-  className?: string;
-}) {
-  return (
-    <label className={`block ${className}`}>
-      <span className="eyebrow text-smoke">{label}</span>
-      {children}
-      {hint && (
-        <span className="mt-2 block text-sm leading-relaxed text-smoke">
-          {hint}
-        </span>
-      )}
-    </label>
-  );
-}
 
 function Notice({ error, saved }: { error?: string; saved?: boolean }) {
   if (error) {
@@ -185,7 +159,7 @@ export function RecordSpendForm({
       <Notice error={state?.error} saved={state?.saved} />
 
       <button type="submit" disabled={pending} className={`${primaryButton} mt-6`}>
-        {pending ? "Recording…" : "Record this"}
+        {pending ? "Recording…" : "Record purchase"}
       </button>
     </form>
   );

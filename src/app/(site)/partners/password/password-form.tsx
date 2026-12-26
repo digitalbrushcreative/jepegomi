@@ -1,10 +1,8 @@
 "use client";
 
 import { useActionState } from "react";
+import { inputClass } from "@/components/form";
 import { type PartnerLoginState, partnerSignInAction } from "../actions";
-
-const inputClass =
-  "mt-2 w-full rounded-md border border-black/15 bg-white px-4 py-3 outline-none transition-colors focus:border-plum focus:ring-2 focus:ring-plum/20";
 
 export function PartnerPasswordForm() {
   const [state, formAction, pending] = useActionState<PartnerLoginState, FormData>(

@@ -181,6 +181,7 @@ function Badge({ count }: { count: number }) {
   return (
     <span className="ml-auto min-w-5 rounded-sm bg-gold px-1.5 py-0.5 text-center text-[11px] font-bold text-brown tabular-nums">
       {count}
+      <span className="sr-only"> waiting</span>
     </span>
   );
 }
@@ -220,7 +221,7 @@ function Rail({
       {sections.map((section, index) => (
         <div key={section.label ?? index} className={index > 0 ? "mt-7" : ""}>
           {section.label && (
-            <p className="px-3 pb-2 text-[11px] font-semibold tracking-[0.14em] text-cream/35 uppercase">
+            <p className="px-3 pb-2 text-[11px] font-semibold tracking-[0.14em] text-cream/60 uppercase">
               {section.label}
             </p>
           )}
@@ -264,7 +265,7 @@ function Rail({
                             {/* The drawer's own dividers: a caption starts a run. */}
                             {child.caption && child.caption !== previous?.caption && (
                               <p
-                                className={`px-2 pb-1 text-[10px] font-semibold tracking-[0.12em] text-cream/30 uppercase ${
+                                className={`px-2 pb-1 text-[11px] font-semibold tracking-[0.12em] text-cream/60 uppercase ${
                                   childIndex > 0 ? "pt-3" : ""
                                 }`}
                               >
@@ -380,7 +381,7 @@ export function AdminChrome({
             <p className="text-[11px] font-semibold tracking-[0.16em] text-gold uppercase">
               Manage
             </p>
-            <p className="truncate text-xs text-cream/50">The site & the giving</p>
+            <p className="truncate text-xs text-cream/65">The site & the giving</p>
           </div>
         </div>
 
@@ -392,7 +393,7 @@ export function AdminChrome({
 
         <div className="border-t border-white/10 px-5 py-4">
           <p className="truncate text-sm font-medium text-white">{user.name}</p>
-          <p className="truncate text-xs text-cream/45">{user.email}</p>
+          <p className="truncate text-xs text-cream/65">{user.email}</p>
           <form action={signOut} className="mt-3">
             <button
               type="submit"

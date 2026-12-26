@@ -302,7 +302,7 @@ export default async function KitchenPage() {
             <h2 className="font-display mt-3 text-3xl font-medium text-white sm:text-[2.6rem]">
               Watching it come together
             </h2>
-            <p className="mt-3 mb-10 text-sm text-white/45">
+            <p className="mt-3 mb-10 text-sm text-white/70">
               {photos.length} photos · tap any to view full size
             </p>
           </div>

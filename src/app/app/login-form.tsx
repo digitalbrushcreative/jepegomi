@@ -2,6 +2,7 @@
 
 import { useState, useTransition } from "react";
 import { createFirstUserAction, signInAction } from "./actions";
+import { inputClass } from "@/app/app/ui";
 
 /**
  * Both forms below hand the browser to /app themselves rather than letting the
@@ -35,9 +36,6 @@ function goToApp() {
   failure that cannot spill a credential. The partner form does not need this,
   because a server action passed to `action` posts on its own.
 */
-
-const inputClass =
-  "mt-2 w-full rounded border border-black/15 bg-white px-4 py-3 outline-none focus:border-plum focus:ring-2 focus:ring-plum/20";
 
 const buttonClass =
   "mt-6 w-full cursor-pointer rounded bg-forest px-6 py-3 font-medium text-white transition-colors hover:bg-forest-light disabled:opacity-60";
@@ -102,7 +100,7 @@ export function LoginForm() {
       }}
     >
       <label className="block">
-        <span className="eyebrow text-smoke">Email</span>
+        <span className="block text-sm font-bold text-smoke">Email</span>
         <input
           name="email"
           type="email"
@@ -114,7 +112,7 @@ export function LoginForm() {
       </label>
 
       <label className="mt-5 block">
-        <span className="eyebrow text-smoke">Password</span>
+        <span className="block text-sm font-bold text-smoke">Password</span>
         <input
           name="password"
           type="password"
@@ -163,7 +161,7 @@ export function FirstUserForm() {
       }}
     >
       <label className="block">
-        <span className="eyebrow text-smoke">Your name</span>
+        <span className="block text-sm font-bold text-smoke">Your name</span>
         <input
           name="name"
           autoFocus
@@ -173,7 +171,7 @@ export function FirstUserForm() {
       </label>
 
       <label className="mt-5 block">
-        <span className="eyebrow text-smoke">Email</span>
+        <span className="block text-sm font-bold text-smoke">Email</span>
         <input
           name="email"
           type="email"
@@ -184,7 +182,7 @@ export function FirstUserForm() {
       </label>
 
       <label className="mt-5 block">
-        <span className="eyebrow text-smoke">Password</span>
+        <span className="block text-sm font-bold text-smoke">Password</span>
         <input
           name="password"
           type="password"

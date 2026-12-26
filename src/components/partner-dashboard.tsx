@@ -395,13 +395,12 @@ export async function PartnerDashboard({
 
           <div className="mt-20 grid gap-14 lg:grid-cols-[1.2fr_1fr] lg:gap-20">
             <div>
-              <p className="eyebrow text-plum">Updates</p>
               {/*
                 Partnered with, not paid for. These churches are not customers
                 who bought a kitchen; the money is one part of a thing they are
                 in with the ministry, and the page they read should say so.
               */}
-              <SectionTitle className="mt-3">
+              <SectionTitle>
                 The work you have partnered with us for
               </SectionTitle>
               <div className="mt-10">
@@ -474,7 +473,7 @@ export async function PartnerDashboard({
 
                     <div className="mt-3 flex flex-wrap items-center gap-3">
                       <span
-                        className={`eyebrow rounded-sm px-3 py-1 ${statusStyles[pledge.status]}`}
+                        className={`rounded-sm px-3 py-1 text-xs font-semibold ${statusStyles[pledge.status]}`}
                       >
                         {PLEDGE_LABELS[pledge.status]}
                       </span>
@@ -704,11 +703,11 @@ function Stat({
 }) {
   return (
     <div className="bg-plum-deep px-7 py-6">
-      <dt className="eyebrow text-white/50">{label}</dt>
+      <dt className="eyebrow text-white/70">{label}</dt>
       <dd className="font-display tabular mt-1.5 text-3xl font-medium text-gold">
         {value}
       </dd>
-      {hint && <p className="mt-1.5 text-xs text-white/45">{hint}</p>}
+      {hint && <p className="mt-1.5 text-xs text-white/65">{hint}</p>}
     </div>
   );
 }

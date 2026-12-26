@@ -10,7 +10,7 @@ import {
   ACCOUNT_VISIBILITIES,
   visibilityOf,
 } from "@/lib/project-accounts";
-import { PageHeader, Panel, Stat } from "../ui";
+import { PageHeader, Panel } from "../ui";
 import { EditSpendForm, RecordSpendForm } from "./spend-forms";
 
 /**
@@ -99,18 +99,14 @@ export default async function AdminSpendingPage() {
       />
 
       {spent.length > 0 && (
-        <div className="grid gap-4 sm:grid-cols-3">
-          <Stat label="Recorded as spent" value={usd(totalSpent)} tone="good" />
-          <Stat
-            label={spent.length === 1 ? "Line recorded" : "Lines recorded"}
-            value={spent.length}
-          />
-          <Stat
-            label={projects.length === 1 ? "Project" : "Projects"}
-            value={projects.length}
-            note="With spending on the books"
-          />
-        </div>
+        <p className="text-smoke">
+          <span className="font-display text-2xl font-medium text-forest tabular-nums">
+            {usd(totalSpent)}
+          </span>{" "}
+          recorded as spent, in {spent.length}{" "}
+          {spent.length === 1 ? "line" : "lines"} across {projects.length}{" "}
+          {projects.length === 1 ? "project" : "projects"}.
+        </p>
       )}
 
       {/* --------------------------------------------- recording another */}

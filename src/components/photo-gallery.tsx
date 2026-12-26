@@ -117,7 +117,7 @@ export function PhotoGallery({
               <p className="eyebrow text-gold/80">
                 {categories.find((c) => c.id === photo.category)?.label}
               </p>
-              <p className="mt-1.5 text-xs leading-relaxed text-white/55">
+              <p className="mt-1.5 text-xs leading-relaxed text-white/70">
                 {photo.caption}
               </p>
             </div>
@@ -161,7 +161,7 @@ export function PhotoGallery({
               )}
             </div>
 
-            <p className="mt-4 text-center text-sm text-white/50">
+            <p className="mt-4 text-center text-sm text-white/70">
               {active.caption}
             </p>
 
@@ -174,7 +174,7 @@ export function PhotoGallery({
               >
                 ←
               </button>
-              <span className="eyebrow min-w-16 text-center text-white/30">
+              <span className="eyebrow min-w-16 text-center text-white/60">
                 {lightboxIndex + 1} / {visible.length}
               </span>
               <button

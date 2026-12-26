@@ -27,9 +27,9 @@ import {
  */
 
 const field =
-  "mt-2 w-full rounded border border-black/15 bg-white px-4 py-2.5 outline-none focus:border-plum focus:ring-2 focus:ring-plum/20";
+  "mt-2 w-full rounded border border-black/45 bg-white px-4 py-2.5 outline-none focus:border-plum focus:ring-2 focus:ring-plum/20";
 const label = "block";
-const labelText = "eyebrow text-smoke";
+const labelText = "block text-sm font-bold text-smoke";
 
 const quietButton =
   "cursor-pointer rounded border border-black/15 px-4 py-2 text-sm font-medium text-smoke transition-colors hover:bg-sand hover:text-plum disabled:opacity-60";
@@ -170,7 +170,7 @@ export function LetterForm({
 
           <div className="grid gap-5 sm:grid-cols-2">
             <label className={label}>
-              <span className={labelText}>Eyebrow</span>
+              <span className={labelText}>Line above the heading</span>
               <input
                 value={draft.eyebrow}
                 onChange={(event) => set("eyebrow", event.target.value)}
@@ -178,7 +178,7 @@ export function LetterForm({
                 className={field}
               />
               <span className="mt-1.5 block text-xs text-smoke">
-                The small line above the heading. Leave it blank for none.
+                Leave it blank for none.
               </span>
             </label>
 

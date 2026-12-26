@@ -4,9 +4,7 @@ import Link from "next/link";
 import { useActionState, useState } from "react";
 import type { Field, LeafField } from "@/cms/schema";
 import { saveContentAction } from "../../actions";
-
-const inputClass =
-  "mt-2 w-full rounded border border-black/15 bg-white px-4 py-3 outline-none focus:border-plum focus:ring-2 focus:ring-plum/20";
+import { inputClass } from "@/app/app/ui";
 
 function Help({ text }: { text?: string }) {
   if (!text) return null;
@@ -39,7 +37,7 @@ function Choice({
 
   return (
     <fieldset>
-      <legend className="eyebrow text-smoke">{field.label}</legend>
+      <legend className="block text-sm font-bold text-smoke">{field.label}</legend>
       <Help text={field.help} />
 
       <div className="mt-3 space-y-2">
@@ -89,7 +87,7 @@ function Leaf({
 
   return (
     <label className="block">
-      <span className="eyebrow text-smoke">{field.label}</span>
+      <span className="block text-sm font-bold text-smoke">{field.label}</span>
 
       {field.type === "prose" ? (
         <textarea
@@ -142,7 +140,7 @@ function ListEditor({
 
   return (
     <fieldset>
-      <legend className="eyebrow text-smoke">{field.label}</legend>
+      <legend className="block text-sm font-bold text-smoke">{field.label}</legend>
       <Help text={field.help} />
 
       <div className="mt-3 space-y-3">
@@ -168,7 +166,7 @@ function ListEditor({
                         next[index] = { ...row, [subKey]: event.target.value };
                         setRows(next);
                       }}
-                      className="mt-1 w-full rounded border border-black/15 bg-white px-3 py-2 text-sm outline-none focus:border-plum"
+                      className="mt-1 w-full rounded border border-black/45 bg-white px-3 py-2 text-sm outline-none focus:border-plum"
                     />
                   </label>
                 ))}
@@ -265,7 +263,7 @@ export function ContentForm({
           disabled={pending}
           className="cursor-pointer rounded bg-forest px-7 py-3 font-medium text-white transition-colors hover:bg-forest-light disabled:opacity-60"
         >
-          {pending ? "Saving…" : "Save"}
+          {pending ? "Saving…" : "Save changes"}
         </button>
 
         {path && (

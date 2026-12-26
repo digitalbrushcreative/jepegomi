@@ -89,7 +89,7 @@ export async function SiteFooter() {
               <span className="block text-sm font-bold text-white/85 transition-colors group-hover:text-white">
                 {link.label}
               </span>
-              <span className="mt-1 block text-sm leading-relaxed text-white/45">
+              <span className="mt-1 block text-sm leading-relaxed text-white/70">
                 {link.blurb}
               </span>
             </Link>

@@ -177,7 +177,7 @@ export default async function AdminNeedPage({
 
               <div className="min-w-0 flex-1">
                 <div className="flex items-baseline justify-between gap-4">
-                  <p className="eyebrow text-plum">
+                  <p className="text-sm font-semibold text-plum">
                     {formatDay(update.createdAt)}
                   </p>
                   <DeleteUpdateButton updateId={update.id} />
