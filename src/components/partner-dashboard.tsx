@@ -395,13 +395,12 @@ export async function PartnerDashboard({
 
           <div className="mt-20 grid gap-14 lg:grid-cols-[1.2fr_1fr] lg:gap-20">
             <div>
-              <p className="eyebrow text-plum">Updates</p>
               {/*
                 Partnered with, not paid for. These churches are not customers
                 who bought a kitchen; the money is one part of a thing they are
                 in with the ministry, and the page they read should say so.
               */}
-              <SectionTitle className="mt-3">
+              <SectionTitle>
                 The work you have partnered with us for
               </SectionTitle>
               <div className="mt-10">

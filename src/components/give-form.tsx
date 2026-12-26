@@ -223,7 +223,7 @@ function ChosenSummary({
         onClick={onChange}
         className="cursor-pointer text-sm font-medium text-plum underline underline-offset-4"
       >
-        Change
+        Change gift
       </button>
     </div>
   );

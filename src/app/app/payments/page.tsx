@@ -125,7 +125,7 @@ export default async function AdminPaymentsPage() {
       <div className="mt-6">
         <Panel
           title="Every attempt"
-          hint="Newest first. A failed row is not a problem to fix — it is the answer to “I tried to give and it did not work”."
+          hint="Newest first. Failed and unfinished attempts are listed too."
         >
           {payments.length === 0 ? (
             <Empty>
@@ -165,7 +165,7 @@ export default async function AdminPaymentsPage() {
 
                       <td className="px-5 py-3">
                         <span className="font-medium">
-                          {payment.giverName ?? "Somebody"}
+                          {payment.giverName ?? "Someone"}
                         </span>
                         {payment.giverEmail && (
                           <a

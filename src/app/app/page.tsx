@@ -138,7 +138,7 @@ export default async function AppPage() {
         title={`Hello, ${user.name.split(" ")[0]}`}
         intro={
           nothingWaiting
-            ? "Nothing is waiting on you. The site is running itself."
+            ? "Nothing is waiting on you."
             : "Here is what is waiting on you."
         }
       />
@@ -177,7 +177,7 @@ export default async function AppPage() {
       <div className="mt-6 grid gap-6 lg:grid-cols-2">
         <Panel
           title="Claims waiting"
-          hint="A church that gave and heard nothing back is the one thing here that gets worse by being left."
+          hint="Claims not yet marked received."
           actions={
             <Link
               href="/app/needs"
@@ -221,7 +221,7 @@ export default async function AppPage() {
               href="/app/enquiries"
               className="text-xs font-medium text-plum underline underline-offset-4"
             >
-              The inbox
+              All enquiries
             </Link>
           }
         >
@@ -257,7 +257,6 @@ export default async function AppPage() {
       <div className="mt-6">
         <Panel
           title="Recently edited"
-          hint="The last few changes to the site."
           actions={
             <Link
               href="/app/pages"
