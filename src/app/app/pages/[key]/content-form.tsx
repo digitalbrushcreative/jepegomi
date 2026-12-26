@@ -39,7 +39,7 @@ function Choice({
 
   return (
     <fieldset>
-      <legend className="eyebrow text-smoke">{field.label}</legend>
+      <legend className="block text-sm font-bold text-smoke">{field.label}</legend>
       <Help text={field.help} />
 
       <div className="mt-3 space-y-2">
@@ -89,7 +89,7 @@ function Leaf({
 
   return (
     <label className="block">
-      <span className="eyebrow text-smoke">{field.label}</span>
+      <span className="block text-sm font-bold text-smoke">{field.label}</span>
 
       {field.type === "prose" ? (
         <textarea
@@ -142,7 +142,7 @@ function ListEditor({
 
   return (
     <fieldset>
-      <legend className="eyebrow text-smoke">{field.label}</legend>
+      <legend className="block text-sm font-bold text-smoke">{field.label}</legend>
       <Help text={field.help} />
 
       <div className="mt-3 space-y-3">

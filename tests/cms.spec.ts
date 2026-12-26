@@ -422,8 +422,8 @@ test.describe("writing an email", () => {
     await page.goto("/app/email");
 
     /*
-      `exact`, because the Eyebrow field's own hint says "the small line above
-      the heading" — and an accessible name is the label plus everything else
+      `exact`, because the field labelled "Line above the heading" also has
+      "heading" in its name — and an accessible name is the label plus everything else
       describing the box, hint included.
     */
     await page.getByLabel("Subject", { exact: true }).fill("The kitchen has a roof on it");

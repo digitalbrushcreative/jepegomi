@@ -115,7 +115,7 @@ export function NoteForm({ id, note }: { id: string; note: string }) {
       <input type="hidden" name="id" value={id} />
 
       <label className="block">
-        <span className="eyebrow text-smoke">Your note</span>
+        <span className="block text-sm font-bold text-smoke">Your note</span>
         <textarea
           name="note"
           rows={2}

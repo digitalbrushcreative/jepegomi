@@ -71,7 +71,7 @@ export function SeedEncounterForm() {
   return (
     <div className="mt-6 border-t border-black/8 pt-6">
       <label className="block max-w-sm">
-        <span className="eyebrow text-smoke">Encounter Church&apos;s email</span>
+        <span className="block text-sm font-bold text-smoke">Encounter Church&apos;s email</span>
         <input
           type="email"
           required
@@ -154,7 +154,7 @@ export function AddPartnerForm() {
     <div>
       <div className="grid gap-4 sm:grid-cols-2">
         <label className="block">
-          <span className="eyebrow text-smoke">Their name</span>
+          <span className="block text-sm font-bold text-smoke">Their name</span>
           <input
             name="name"
             required
@@ -166,7 +166,7 @@ export function AddPartnerForm() {
         </label>
 
         <label className="block">
-          <span className="eyebrow text-smoke">Email</span>
+          <span className="block text-sm font-bold text-smoke">Email</span>
           <input
             name="email"
             type="email"
@@ -182,7 +182,7 @@ export function AddPartnerForm() {
         </label>
 
         <label className="block">
-          <span className="eyebrow text-smoke">Kind</span>
+          <span className="block text-sm font-bold text-smoke">Kind</span>
           <select
             name="kind"
             value={fields.kind}
@@ -198,7 +198,7 @@ export function AddPartnerForm() {
         </label>
 
         <label className="block">
-          <span className="eyebrow text-smoke">Where they are</span>
+          <span className="block text-sm font-bold text-smoke">Where they are</span>
           <input
             name="location"
             value={fields.location}
@@ -209,7 +209,7 @@ export function AddPartnerForm() {
         </label>
 
         <label className="block">
-          <span className="eyebrow text-smoke">Who to write to</span>
+          <span className="block text-sm font-bold text-smoke">Who to write to</span>
           <input
             name="contactName"
             value={fields.contactName}
@@ -220,7 +220,7 @@ export function AddPartnerForm() {
       </div>
 
       <label className="mt-4 block">
-        <span className="eyebrow text-smoke">Your note</span>
+        <span className="block text-sm font-bold text-smoke">Your note</span>
         <textarea
           name="note"
           rows={2}
@@ -314,7 +314,7 @@ export function RecordGiftForm({
     <div>
       <div className="grid gap-4 sm:grid-cols-2">
         <label className="block">
-          <span className="eyebrow text-smoke">How much, in dollars</span>
+          <span className="block text-sm font-bold text-smoke">How much, in dollars</span>
           <input
             name="amount"
             required
@@ -327,7 +327,7 @@ export function RecordGiftForm({
         </label>
 
         <label className="block">
-          <span className="eyebrow text-smoke">Has it arrived?</span>
+          <span className="block text-sm font-bold text-smoke">Has it arrived?</span>
           <select
             name="status"
             value={status}
@@ -341,7 +341,7 @@ export function RecordGiftForm({
       </div>
 
       <label className="mt-4 block">
-        <span className="eyebrow text-smoke">What was it towards?</span>
+        <span className="block text-sm font-bold text-smoke">What was it towards?</span>
         <select
           name="towards"
           required
@@ -379,7 +379,7 @@ export function RecordGiftForm({
 
       {towards === "other" && (
         <label className="mt-4 block">
-          <span className="eyebrow text-smoke">In your words</span>
+          <span className="block text-sm font-bold text-smoke">In your words</span>
           <input
             name="designation"
             required
@@ -397,7 +397,7 @@ export function RecordGiftForm({
       )}
 
       <label className="mt-4 block">
-        <span className="eyebrow text-smoke">Anything they said with it</span>
+        <span className="block text-sm font-bold text-smoke">Anything they said with it</span>
         <textarea
           name="message"
           rows={2}
@@ -552,7 +552,7 @@ export function IssueLoginForm({ partner }: { partner: PartnerWithTotals }) {
   return (
     <div>
       <label className="block">
-        <span className="eyebrow text-smoke">
+        <span className="block text-sm font-bold text-smoke">
           {partner.hasLogin ? "Set a new password" : "Give them a password"}
         </span>
         <input
@@ -691,7 +691,7 @@ export function ReadersPanel({
 
       <div className="mt-6 grid gap-4 sm:grid-cols-2">
         <label className="block">
-          <span className="eyebrow text-smoke">Their email</span>
+          <span className="block text-sm font-bold text-smoke">Their email</span>
           <input
             type="email"
             value={fields.email}
@@ -706,7 +706,7 @@ export function ReadersPanel({
         </label>
 
         <label className="block">
-          <span className="eyebrow text-smoke">Who they are</span>
+          <span className="block text-sm font-bold text-smoke">Who they are</span>
           <input
             value={fields.name}
             onChange={(event) => set("name", event.target.value)}
@@ -721,7 +721,7 @@ export function ReadersPanel({
       </div>
 
       <label className="mt-4 block">
-        <span className="eyebrow text-smoke">Your note</span>
+        <span className="block text-sm font-bold text-smoke">Your note</span>
         <input
           value={fields.note}
           onChange={(event) => set("note", event.target.value)}
@@ -826,7 +826,7 @@ export function PartnerDetailsForm({ partner }: { partner: PartnerWithTotals }) 
     <div>
       <div className="grid gap-4 sm:grid-cols-2">
         <label className="block">
-          <span className="eyebrow text-smoke">Name</span>
+          <span className="block text-sm font-bold text-smoke">Name</span>
           <input
             name="name"
             required
@@ -837,7 +837,7 @@ export function PartnerDetailsForm({ partner }: { partner: PartnerWithTotals }) 
         </label>
 
         <label className="block">
-          <span className="eyebrow text-smoke">Kind</span>
+          <span className="block text-sm font-bold text-smoke">Kind</span>
           <select
             name="kind"
             value={fields.kind}
@@ -853,7 +853,7 @@ export function PartnerDetailsForm({ partner }: { partner: PartnerWithTotals }) 
         </label>
 
         <label className="block">
-          <span className="eyebrow text-smoke">Where they are</span>
+          <span className="block text-sm font-bold text-smoke">Where they are</span>
           <input
             name="location"
             value={fields.location}
@@ -863,7 +863,7 @@ export function PartnerDetailsForm({ partner }: { partner: PartnerWithTotals }) 
         </label>
 
         <label className="block">
-          <span className="eyebrow text-smoke">Who to write to</span>
+          <span className="block text-sm font-bold text-smoke">Who to write to</span>
           <input
             name="contactName"
             value={fields.contactName}
@@ -874,7 +874,7 @@ export function PartnerDetailsForm({ partner }: { partner: PartnerWithTotals }) 
       </div>
 
       <label className="mt-4 block">
-        <span className="eyebrow text-smoke">Your note</span>
+        <span className="block text-sm font-bold text-smoke">Your note</span>
         <textarea
           name="note"
           rows={2}

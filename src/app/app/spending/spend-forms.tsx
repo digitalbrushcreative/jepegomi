@@ -42,7 +42,7 @@ function Field({
 }) {
   return (
     <label className={`block ${className}`}>
-      <span className="eyebrow text-smoke">{label}</span>
+      <span className="block text-sm font-bold text-smoke">{label}</span>
       {children}
       {hint && (
         <span className="mt-2 block text-sm leading-relaxed text-smoke">

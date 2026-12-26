@@ -102,7 +102,7 @@ export function LoginForm() {
       }}
     >
       <label className="block">
-        <span className="eyebrow text-smoke">Email</span>
+        <span className="block text-sm font-bold text-smoke">Email</span>
         <input
           name="email"
           type="email"
@@ -114,7 +114,7 @@ export function LoginForm() {
       </label>
 
       <label className="mt-5 block">
-        <span className="eyebrow text-smoke">Password</span>
+        <span className="block text-sm font-bold text-smoke">Password</span>
         <input
           name="password"
           type="password"
@@ -163,7 +163,7 @@ export function FirstUserForm() {
       }}
     >
       <label className="block">
-        <span className="eyebrow text-smoke">Your name</span>
+        <span className="block text-sm font-bold text-smoke">Your name</span>
         <input
           name="name"
           autoFocus
@@ -173,7 +173,7 @@ export function FirstUserForm() {
       </label>
 
       <label className="mt-5 block">
-        <span className="eyebrow text-smoke">Email</span>
+        <span className="block text-sm font-bold text-smoke">Email</span>
         <input
           name="email"
           type="email"
@@ -184,7 +184,7 @@ export function FirstUserForm() {
       </label>
 
       <label className="mt-5 block">
-        <span className="eyebrow text-smoke">Password</span>
+        <span className="block text-sm font-bold text-smoke">Password</span>
         <input
           name="password"
           type="password"
