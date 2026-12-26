@@ -19,9 +19,7 @@ import {
   setVerifiedAction,
   updatePartnerAction,
 } from "./actions";
-
-const inputClass =
-  "mt-2 w-full rounded border border-black/15 bg-white px-4 py-3 outline-none focus:border-plum focus:ring-2 focus:ring-plum/20";
+import { inputClass } from "@/app/app/ui";
 
 const quietButton =
   "cursor-pointer rounded border border-black/15 px-4 py-2 text-sm font-medium text-smoke transition-colors hover:bg-sand hover:text-plum disabled:opacity-60";

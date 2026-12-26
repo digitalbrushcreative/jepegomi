@@ -4,9 +4,7 @@ import Link from "next/link";
 import { useActionState, useState } from "react";
 import type { Field, LeafField } from "@/cms/schema";
 import { saveContentAction } from "../../actions";
-
-const inputClass =
-  "mt-2 w-full rounded border border-black/15 bg-white px-4 py-3 outline-none focus:border-plum focus:ring-2 focus:ring-plum/20";
+import { inputClass } from "@/app/app/ui";
 
 function Help({ text }: { text?: string }) {
   if (!text) return null;
@@ -168,7 +166,7 @@ function ListEditor({
                         next[index] = { ...row, [subKey]: event.target.value };
                         setRows(next);
                       }}
-                      className="mt-1 w-full rounded border border-black/15 bg-white px-3 py-2 text-sm outline-none focus:border-plum"
+                      className="mt-1 w-full rounded border border-black/45 bg-white px-3 py-2 text-sm outline-none focus:border-plum"
                     />
                   </label>
                 ))}

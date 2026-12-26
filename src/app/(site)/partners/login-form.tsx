@@ -1,10 +1,8 @@
 "use client";
 
 import { useActionState } from "react";
+import { inputClass } from "@/components/form";
 import { type CodeSignInState, codeSignInAction } from "./actions";
-
-const inputClass =
-  "mt-2 w-full rounded-md border border-black/15 bg-white px-4 py-3 outline-none transition-colors focus:border-plum focus:ring-2 focus:ring-plum/20";
 
 const buttonClass =
   "mt-7 w-full cursor-pointer rounded-sm bg-forest px-7 py-3.5 text-[0.95rem] font-bold text-white shadow-warm transition-all hover:bg-forest-light disabled:translate-y-0 disabled:opacity-60";

@@ -1187,7 +1187,7 @@ export function GiveForm({
                   : "Whatever you can. Nothing is taken now — this tells us what to expect, and what to write back to you about."
             }
           >
-            <div className="mt-2 flex items-center gap-2 rounded-md border border-black/15 bg-white px-4 py-3 focus-within:border-plum focus-within:ring-2 focus-within:ring-plum/20">
+            <div className="mt-2 flex items-center gap-2 rounded-md border border-black/45 bg-white px-4 py-3 focus-within:border-plum focus-within:ring-2 focus-within:ring-plum/20">
               <span className="font-display text-lg font-medium text-smoke">$</span>
               <input
                 name="amount"

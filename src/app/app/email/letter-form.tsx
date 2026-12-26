@@ -27,7 +27,7 @@ import {
  */
 
 const field =
-  "mt-2 w-full rounded border border-black/15 bg-white px-4 py-2.5 outline-none focus:border-plum focus:ring-2 focus:ring-plum/20";
+  "mt-2 w-full rounded border border-black/45 bg-white px-4 py-2.5 outline-none focus:border-plum focus:ring-2 focus:ring-plum/20";
 const label = "block";
 const labelText = "block text-sm font-bold text-smoke";
 

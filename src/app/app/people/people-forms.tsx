@@ -2,9 +2,7 @@
 
 import { useActionState, useTransition } from "react";
 import { inviteUserAction, removeUserAction } from "../actions";
-
-const inputClass =
-  "mt-2 w-full rounded border border-black/15 bg-white px-4 py-3 outline-none focus:border-plum focus:ring-2 focus:ring-plum/20";
+import { inputClass } from "@/app/app/ui";
 
 export function InviteForm() {
   const [state, formAction, pending] = useActionState(

@@ -8,6 +8,33 @@ import Link from "next/link";
  * dozen pages rather than one tool. These are the four pieces they share.
  */
 
+/** The text input every staff form uses. */
+export const inputClass =
+  "mt-2 w-full rounded border border-black/45 bg-white px-4 py-3 outline-none focus:border-plum focus:ring-2 focus:ring-plum/20";
+
+/** A labelled form field: sentence-case label, the control, then any hint. */
+export function Field({
+  label,
+  hint,
+  children,
+  className = "",
+}: {
+  label: string;
+  hint?: string;
+  children: React.ReactNode;
+  className?: string;
+}) {
+  return (
+    <label className={`block ${className}`}>
+      <span className="block text-sm font-bold text-smoke">{label}</span>
+      {children}
+      {hint && (
+        <span className="mt-2 block text-sm leading-relaxed text-smoke">{hint}</span>
+      )}
+    </label>
+  );
+}
+
 /** The title block at the top of a screen. */
 export function PageHeader({
   title,

@@ -2,6 +2,7 @@
 
 import { useState, useTransition } from "react";
 import { createFirstUserAction, signInAction } from "./actions";
+import { inputClass } from "@/app/app/ui";
 
 /**
  * Both forms below hand the browser to /app themselves rather than letting the
@@ -35,9 +36,6 @@ function goToApp() {
   failure that cannot spill a credential. The partner form does not need this,
   because a server action passed to `action` posts on its own.
 */
-
-const inputClass =
-  "mt-2 w-full rounded border border-black/15 bg-white px-4 py-3 outline-none focus:border-plum focus:ring-2 focus:ring-plum/20";
 
 const buttonClass =
   "mt-6 w-full cursor-pointer rounded bg-forest px-6 py-3 font-medium text-white transition-colors hover:bg-forest-light disabled:opacity-60";

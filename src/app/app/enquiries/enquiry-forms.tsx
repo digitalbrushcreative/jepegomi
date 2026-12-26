@@ -121,7 +121,7 @@ export function NoteForm({ id, note }: { id: string; note: string }) {
           rows={2}
           defaultValue={note}
           placeholder="Visited on the 14th, wants Grade 2 in January."
-          className="mt-2 w-full rounded border border-black/15 bg-white px-4 py-3 outline-none focus:border-plum focus:ring-2 focus:ring-plum/20"
+          className="mt-2 w-full rounded border border-black/45 bg-white px-4 py-3 outline-none focus:border-plum focus:ring-2 focus:ring-plum/20"
         />
       </label>
 
