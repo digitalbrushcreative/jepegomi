@@ -213,7 +213,7 @@ test.describe("where the money went", () => {
       await expect(add.getByLabel(label)).toBeVisible();
     }
 
-    await expect(add.getByRole("button", { name: "Record this" })).toBeVisible();
+    await expect(add.getByRole("button", { name: "Record purchase" })).toBeVisible();
   });
 
   test("offers no way to put an expense on the public site", async ({ page }) => {
@@ -275,7 +275,7 @@ test.describe("pages", () => {
 
     await expect(page).toHaveURL(/\/app\/pages\/home$/);
     await expect(page.getByRole("heading", { name: "Home", level: 1 })).toBeVisible();
-    await expect(page.getByRole("button", { name: "Save" })).toBeVisible();
+    await expect(page.getByRole("button", { name: "Save changes" })).toBeVisible();
     await expect(page.getByRole("link", { name: "View page" })).toBeVisible();
   });
 
@@ -328,7 +328,7 @@ test.describe("pages", () => {
     for (const key of Object.keys(documents)) {
       const response = await page.goto(`/app/pages/${key}`);
       expect(response?.status(), `${key} should render`).toBeLessThan(400);
-      await expect(page.getByRole("button", { name: "Save" })).toBeVisible();
+      await expect(page.getByRole("button", { name: "Save changes" })).toBeVisible();
     }
   });
 });

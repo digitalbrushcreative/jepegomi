@@ -588,7 +588,7 @@ export function IssueLoginForm({ partner }: { partner: PartnerWithTotals }) {
 
       <div className="mt-4 flex flex-wrap items-center gap-3">
         <button type="button" onClick={suggest} className={quietButton}>
-          Suggest one
+          Suggest a password
         </button>
         <button
           type="button"
@@ -607,12 +607,12 @@ export function IssueLoginForm({ partner }: { partner: PartnerWithTotals }) {
           }}
           className="cursor-pointer rounded bg-forest px-5 py-2 text-sm font-medium text-white transition-colors hover:bg-forest-light disabled:opacity-60"
         >
-          {pending ? "Saving…" : partner.hasLogin ? "Change it" : "Give them a login"}
+          {pending ? "Saving…" : partner.hasLogin ? "Change password" : "Give them a login"}
         </button>
       </div>
 
       <p className="mt-3 text-xs leading-relaxed text-smoke">
-        Shown in plain text on purpose, so you can read it out to them if you
+        At least 10 characters. Shown in plain text on purpose, so you can read it out to them if you
         would rather not send it.
       </p>
 

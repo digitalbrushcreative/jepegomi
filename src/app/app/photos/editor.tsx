@@ -141,10 +141,10 @@ function SlotCard({
           />
         ) : (
           <div className="px-4 text-center">
-            <p className="font-display text-3xl font-medium text-black/15">
+            <p className="font-display text-3xl font-medium text-smoke">
               {slot.label}
             </p>
-            <p className="eyebrow mt-1 text-smoke/60">Drop photo</p>
+            <p className="mt-1 text-sm text-smoke">Drop or choose a photo</p>
           </div>
         )}
 
@@ -165,9 +165,9 @@ function SlotCard({
           <button
             type="button"
             onClick={remove}
-            className="eyebrow cursor-pointer text-smoke/70 underline underline-offset-2 hover:text-plum"
+            className="eyebrow cursor-pointer text-smoke underline underline-offset-2 hover:text-plum"
           >
-            Remove
+            Remove photo
           </button>
         )}
       </div>

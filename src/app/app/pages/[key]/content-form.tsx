@@ -265,7 +265,7 @@ export function ContentForm({
           disabled={pending}
           className="cursor-pointer rounded bg-forest px-7 py-3 font-medium text-white transition-colors hover:bg-forest-light disabled:opacity-60"
         >
-          {pending ? "Saving…" : "Save"}
+          {pending ? "Saving…" : "Save changes"}
         </button>
 
         {path && (

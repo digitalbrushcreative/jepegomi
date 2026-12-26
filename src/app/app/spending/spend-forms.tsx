@@ -185,7 +185,7 @@ export function RecordSpendForm({
       <Notice error={state?.error} saved={state?.saved} />
 
       <button type="submit" disabled={pending} className={`${primaryButton} mt-6`}>
-        {pending ? "Recording…" : "Record this"}
+        {pending ? "Recording…" : "Record purchase"}
       </button>
     </form>
   );

@@ -66,7 +66,7 @@ export function StatusButtons({
           onClick={() => move("closed")}
           className={quietButton}
         >
-          Close it
+          Close enquiry
         </button>
       )}
     </div>

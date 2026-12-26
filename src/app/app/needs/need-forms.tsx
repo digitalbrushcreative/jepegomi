@@ -754,7 +754,7 @@ export function PledgeActions({
           onClick={() => move("received", "Mark this as received? Only do this once the money is actually in.")}
           className="cursor-pointer rounded bg-forest px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-forest-light disabled:opacity-60"
         >
-          Money received
+          Mark as received
         </button>
       )}
 
@@ -781,7 +781,7 @@ export function PledgeActions({
           }
           className={quietButton}
         >
-          Withdraw
+          Withdraw claim
         </button>
       )}
 
@@ -792,7 +792,7 @@ export function PledgeActions({
           onClick={() => move("pending")}
           className={quietButton}
         >
-          Put it back
+          Restore claim
         </button>
       )}
     </div>
