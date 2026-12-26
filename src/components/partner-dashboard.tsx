@@ -704,11 +704,11 @@ function Stat({
 }) {
   return (
     <div className="bg-plum-deep px-7 py-6">
-      <dt className="eyebrow text-white/50">{label}</dt>
+      <dt className="eyebrow text-white/70">{label}</dt>
       <dd className="font-display tabular mt-1.5 text-3xl font-medium text-gold">
         {value}
       </dd>
-      {hint && <p className="mt-1.5 text-xs text-white/45">{hint}</p>}
+      {hint && <p className="mt-1.5 text-xs text-white/65">{hint}</p>}
     </div>
   );
 }

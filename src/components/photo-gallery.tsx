@@ -174,7 +174,7 @@ export function PhotoGallery({
               >
                 ←
               </button>
-              <span className="eyebrow min-w-16 text-center text-white/30">
+              <span className="eyebrow min-w-16 text-center text-white/60">
                 {lightboxIndex + 1} / {visible.length}
               </span>
               <button

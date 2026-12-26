@@ -76,7 +76,7 @@ export function GivingDetailsForm({ email }: { email: string }) {
         </p>
       )}
 
-      <p className="mt-4 text-xs leading-relaxed text-white/45">
+      <p className="mt-4 text-xs leading-relaxed text-white/65">
         We send the details and a copy to the ministry, so we know to look out
         for your gift. Your address is not stored, published or added to a
         mailing list. You can also write to{" "}
@@ -86,7 +86,7 @@ export function GivingDetailsForm({ email }: { email: string }) {
         .
       </p>
 
-      <CaptchaNotice className="mt-3 text-white/45" />
+      <CaptchaNotice className="mt-3 text-white/65" />
     </form>
   );
 }
